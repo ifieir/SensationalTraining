@@ -3,27 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
     <title>Sensational Training</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #333; color: white; padding: 10px 0; }
+        nav { display: flex; justify-content: space-around; }
+        section { padding: 20px; }
+        footer { text-align: center; padding: 10px; background: #333; color: white; }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.1/gsap.min.js"></script>
 </head>
 <body>
-    <header>
-        <h1>Welcome to Sensational Training</h1>
-    </header>
-    <main>
-        <section>
-            <h2>Your Training Dashboard</h2>
-            <p>Track your workouts and progress!</p>
-        </section>
-        <section id="animations">
-            <h2>Animations Using GSAP</h2>
-            <div class="animated-box"></div>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 Sensational Training</p>
-    </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
-    <script src="script.js"></script>
+<header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#scientific-basis">Scientific Basis</a>
+        <a href="#tools">Tools</a>
+        <a href="#signals">Signals</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+<section id="hero">
+    <h1>Welcome to Sensational Training</h1>
+    <p>Your journey to enhanced performance starts here.</p>
+</section>
+<section id="scientific-basis">
+    <h2>Scientific Basis</h2>
+    <p>Various studies and research underscore the effectiveness of our training methodologies.</p>
+</section>
+<section id="tools">
+    <h2>Tools</h2>
+    <p>We provide the latest tools to help optimize your training.</p>
+</section>
+<section id="signals">
+    <h2>Signals</h2>
+    <p>Learn how to recognize and interpret training signals effectively.</p>
+</section>
+<section id="equation">
+    <h2>Equation</h2>
+    <p>Q = mc² is a fundamental equation explaining our training philosophy.</p>
+</section>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@sensationtraining.com</p>
+</section>
+<footer>
+    <p>&copy; 2026 Sensational Training. All rights reserved.</p>
+</footer>
+<script>
+    gsap.from("#hero", { duration: 1, opacity: 0, y: -50 });
+    gsap.from("nav", { duration: 1, opacity: 0, delay: 0.5, y: -20, stagger: 0.1 });
+    gsap.from("section", { duration: 1, opacity: 0, delay: 1, y: 20, stagger: 0.2 });
+</script>
 </body>
 </html>
